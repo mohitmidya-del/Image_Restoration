@@ -179,3 +179,22 @@ pandas==2.2.1
 - **Subject:** PCC-IT-502 — Image Processing
 - **Type:** Mini Project
 - **Algorithm paradigm:** Classical Computer Vision (no deep learning)
+
+- ---
+
+## Technologies Used
+
+- **Python:** Main programming language used for the project.
+- **OpenCV:** Used for image processing and restoration.
+- **Streamlit:** Used to create an interactive web interface.
+- **Image Processing Techniques:**
+  - Image Denoising
+  - Morphological Scratch Inpainting
+  - CLAHE Contrast Enhancement
+  - Unsharp Masking
+
+## Future Improvements
+
+- Improve scratch detection and removal.
+- Enhance restoration quality for severely damaged photographs.
+- Improve the user interface and user experience.
